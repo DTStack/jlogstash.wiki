@@ -67,7 +67,7 @@
 
 -l:日志文件路径
 
--w:filter和output 线程数 默认是根据的机器去的cpu核数
+-w:filter和output 线程数 默认是根据的机器cpu核数
 
 -q:input quene size 默认是 1000
 
