@@ -1,11 +1,11 @@
 #现在已有的公共插件：
 
 ##inputs: 
-  ###Kafka 
-  ###Stdin 
-  ###Tcp(mina实现) 
-  ###Netty(netty 实现) 
-  ###Beats
+  ###Kafka: 
+  ###Stdin: 
+  ###Tcp(mina实现): 
+  ###Netty(netty 实现): 
+  ###Beats:
 
 filters:
   -Add 
