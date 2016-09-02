@@ -1,6 +1,6 @@
 ###现在已有的公共插件：
 
-inputs: 
+*inputs: 
   -Kafka 
   -Stdin 
   -Tcp(mina实现) 
