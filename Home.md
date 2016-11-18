@@ -10,6 +10,8 @@
     Netty(netty 实现): 
 
     Beats:
+    
+    File:
 
 ##filters:
    Add:
@@ -49,6 +51,8 @@
    File: 
 
    Kafka: 
+
+   Netty:
 
    Performance: 
      记录一段时间内处理的记录数
