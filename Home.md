@@ -46,6 +46,8 @@
 
 
 ##outputs:
+   Elasticsearch5:
+
    Elasticsearch:
  
    File: 
@@ -73,7 +75,7 @@
 
 -w:filter和output 线程数 默认是根据的机器cpu核数
 
--q:input quene size 默认是 1000
+-q:input queue size 默认是 1000
 
 -v: info级别
 
